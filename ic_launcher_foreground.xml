@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle background ring track -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24"
+        android:strokeWidth="5"
+        android:strokeColor="#21262D" />
+
+    <!-- Electric cyan 20-hour progress arc (270 degrees) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,24 A30,30 0 1,1 24,54"
+        android:strokeWidth="5.5"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round" />
+
+    <!-- Stopwatch top crown -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M48,15 h12 a2,2 0 0,1 2,2 v2 a2,2 0 0,1 -2,2 h-12 a2,2 0 0,1 -2,-2 v-2 a2,2 0 0,1 2,-2 z" />
+
+    <!-- Bold geometric "2" -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M37,48 C37,44 40,42 44,42 C48,42 50,44.5 50,47.5 C50,51 46,53.5 37,61 L50,61"
+        android:strokeWidth="4.2"
+        android:strokeColor="#F0F6FC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bold geometric "0" -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M62,42 C66.5,42 69.5,45.8 69.5,51.5 C69.5,57.2 66.5,61 62,61 C57.5,61 54.5,57.2 54.5,51.5 C54.5,45.8 57.5,42 62,42 Z"
+        android:strokeWidth="4.2"
+        android:strokeColor="#00E5FF"
+        android:strokeLineJoin="round" />
+
+    <!-- Emerald milestone dot at 12 o'clock -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M54,24 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+</vector>
