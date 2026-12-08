@@ -132,7 +132,7 @@ class TimerForegroundService : Service() {
         val notification = NotificationCompat.Builder(this, CHANNEL_ALERTS)
             .setSmallIcon(android.R.drawable.ic_dialog_info)
             .setContentTitle("20-Hour Challenge Completed!")
-            .setContentText("Congratulations! You finished 20 hours on "$title".")
+            .setContentText("Congratulations! You finished 20 hours on $title.")
             .setAutoCancel(true)
             .setPriority(NotificationCompat.PRIORITY_HIGH)
             .build()
